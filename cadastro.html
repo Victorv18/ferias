@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criar conta - Pé na areia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a class="logo" href="index.html">Pé na areia</a>
+        <nav><a href="index.html">Voltar ao início</a><a href="login.html">Entrar</a></nav>
+        <button id="theme-button" type="button">Tema escuro</button>
+    </header>
+
+    <main class="pagina-conta">
+        <section class="formulario-conta">
+            <h1>Criar conta</h1>
+            <p>Preencha seus dados para criar uma conta demonstrativa.</p>
+            <form id="signup-form">
+                <label for="nome-cadastro">Nome</label>
+                <input id="nome-cadastro" type="text" placeholder="Seu nome" required>
+                <label for="email-cadastro">E-mail</label>
+                <input id="email-cadastro" type="email" placeholder="Seu e-mail" required>
+                <label for="senha-cadastro">Senha</label>
+                <input id="senha-cadastro" type="password" minlength="4" placeholder="Crie uma senha" required>
+                <button type="submit">Criar conta</button>
+                <p id="signup-message"></p>
+            </form>
+            <p class="conta-link">Já tem conta? <a href="login.html">Entrar</a></p>
+        </section>
+    </main>
+    <footer>Pé na areia - Projeto escolar</footer>
+    <script src="script.js"></script>
+</body>
+</html>

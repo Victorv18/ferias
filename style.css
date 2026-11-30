@@ -1,0 +1,276 @@
+/* Estilos gerais */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f8f8;
+    color: #203746;
+}
+
+/* Cabeçalho e menu */
+header {
+    background-color: white;
+    padding: 18px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    border-bottom: 1px solid #dce5e8;
+}
+.logo {
+    color: #126782;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+nav a {
+    color: #203746;
+    text-decoration: none;
+}
+nav a:hover {
+    color: #e4775e;
+}
+button, .link-botao {
+    background-color: #e4775e;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 16px;
+    font-size: 15px;
+    cursor: pointer;
+    text-decoration: none;
+}
+button:hover, .link-botao:hover {
+    background-color: #c95f48;
+}
+#theme-button {
+    background-color: #126782;
+}
+
+/* Página inicial */
+.inicio {
+    padding: 45px 6%;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    background-color: #dceff3;
+}
+.texto-inicio {
+    flex: 1;
+}
+.texto-inicio h1 {
+    font-size: 40px;
+    color: #126782;
+}
+.texto-inicio p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+.inicio img {
+    width: 48%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Destinos e pacotes */
+.conteudo {
+    padding: 45px 6%;
+}
+.conteudo h2 {
+    color: #126782;
+    font-size: 30px;
+    margin-top: 0;
+}
+.destinos {
+    display: flex;
+    gap: 20px;
+}
+.destino {
+    flex: 1;
+    background-color: white;
+    border: 1px solid #dce5e8;
+    border-radius: 8px;
+    padding: 15px;
+}
+.destino img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.destino h3 {
+    color: #126782;
+}
+.destino p {
+    line-height: 1.5;
+}
+.destino strong, .pacote strong {
+    color: #e4775e;
+}
+.pacotes {
+    background-color: #eaf3f5;
+}
+.pacote {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #cbdce1;
+    padding: 15px 0;
+    gap: 15px;
+}
+.pacote h3, .pacote p {
+    margin: 5px 0;
+}
+.aviso {
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+/* Formulários */
+.inscricao {
+    display: flex;
+    gap: 35px;
+}
+.inscricao > div {
+    flex: 1;
+}
+form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+label {
+    font-weight: bold;
+}
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #bdcdd3;
+    border-radius: 5px;
+    font-size: 15px;
+    background-color: white;
+    color: #203746;
+}
+#trip-message, #login-message, #signup-message {
+    color: #126782;
+    min-height: 20px;
+}
+
+/* Páginas de login e cadastro */
+.pagina-conta {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 6%;
+}
+.formulario-conta {
+    width: 100%;
+    max-width: 430px;
+    background-color: white;
+    border: 1px solid #dce5e8;
+    border-radius: 8px;
+    padding: 25px;
+}
+.formulario-conta h1 {
+    color: #126782;
+}
+.conta-link a {
+    color: #126782;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #126782;
+    color: white;
+}
+
+/* Tema escuro */
+body.escuro {
+    background-color: #17252d;
+    color: #e9f1f3;
+}
+body.escuro header,
+body.escuro .destino,
+body.escuro .formulario-conta {
+    background-color: #243640;
+    border-color: #40545e;
+}
+body.escuro nav a,
+body.escuro input,
+body.escuro select {
+    color: #e9f1f3;
+}
+body.escuro input,
+body.escuro select {
+    background-color: #17252d;
+    border-color: #526872;
+}
+body.escuro .inicio,
+body.escuro .pacotes {
+    background-color: #203640;
+}
+body.escuro .pacote {
+    border-color: #40545e;
+}
+body.escuro .texto-inicio h1,
+body.escuro .conteudo h2,
+body.escuro .destino h3,
+body.escuro .formulario-conta h1,
+body.escuro .logo {
+    color: #8bd2e6;
+}
+body.escuro #theme-button {
+    background-color: #e4775e;
+}
+
+/* Ajustes para telas menores */
+@media (max-width: 800px) {
+    header {
+        flex-direction: column;
+    }
+    .inicio {
+        flex-direction: column;
+    }
+    .inicio img {
+        width: 100%;
+    }
+    .destinos {
+        flex-wrap: wrap;
+    }
+    .destino {
+        min-width: 45%;
+    }
+    .inscricao {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 500px) {
+    nav {
+        justify-content: center;
+    }
+    .texto-inicio h1 {
+        font-size: 30px;
+    }
+    .destino {
+        min-width: 100%;
+    }
+    .pacote {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

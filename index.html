@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pé na areia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a class="logo" href="index.html">Pé na areia</a>
+        <nav>
+            <a href="#destinos">Destinos</a>
+            <a href="#pacotes">Pacotes</a>
+            <a href="#inscricao">Inscrição</a>
+            <a href="login.html">Entrar</a>
+            <a href="cadastro.html">Criar conta</a>
+        </nav>
+        <button id="theme-button" type="button">Tema escuro</button>
+    </header>
+
+    <main>
+        <section class="inicio" id="inicio">
+            <div class="texto-inicio">
+                <h1>Suas férias começam perto do mar!</h1>
+                <p>Escolha uma praia, prepare as malas e aproveite dias de descanso e diversão.</p>
+                <a class="link-botao" href="#destinos">Conheça os destinos</a>
+            </div>
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80" alt="Praia com água azul e areia clara">
+        </section>
+
+        <section class="conteudo" id="destinos">
+            <h2>Destinos</h2>
+            <div class="destinos">
+                <article class="destino">
+                    <img src="https://images.unsplash.com/photo-1500379323583-2f4b9f9f8f9b?auto=format&fit=crop&w=800&q=80" alt="Praia de Ubatuba">
+                    <h3>Ubatuba - SP</h3>
+                    <p>Praias bonitas e muita natureza.</p>
+                    <strong>A partir de R$ 390</strong>
+                </article>
+                <article class="destino">
+                    <img src="https://images.unsplash.com/photo-1506953823976-52e1fdc0149a?auto=format&fit=crop&w=800&q=80" alt="Praia de Florianópolis">
+                    <h3>Florianópolis - SC</h3>
+                    <p>Trilhas, praias e paisagens incríveis.</p>
+                    <strong>A partir de R$ 620</strong>
+                </article>
+                <article class="destino">
+                    <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=800&q=80" alt="Praia de Porto Seguro">
+                    <h3>Porto Seguro - BA</h3>
+                    <p>Sol, cultura e diversão para todos.</p>
+                    <strong>A partir de R$ 850</strong>
+                </article>
+            </div>
+        </section>
+
+        <section class="conteudo pacotes" id="pacotes">
+            <h2>Pacotes de viagem</h2>
+            <div class="pacote">
+                <div><h3>Fim de semana</h3><p>2 dias de hospedagem</p></div>
+                <strong>R$ 390 por pessoa</strong>
+            </div>
+            <div class="pacote">
+                <div><h3>Férias curtas</h3><p>4 dias com café da manhã</p></div>
+                <strong>R$ 620 por pessoa</strong>
+            </div>
+            <div class="pacote">
+                <div><h3>Férias completas</h3><p>6 dias com café da manhã</p></div>
+                <strong>R$ 850 por pessoa</strong>
+            </div>
+            <p class="aviso">Valores de exemplo para o projeto escolar. Datas sugeridas: janeiro, fevereiro e março de 2027.</p>
+        </section>
+
+        <section class="conteudo inscricao" id="inscricao">
+            <div>
+                <h2>Inscreva-se para sua viagem</h2>
+                <p>Preencha o formulário e escolha seu destino.</p>
+            </div>
+            <form id="trip-form">
+                <label for="name">Nome completo</label>
+                <input id="name" type="text" placeholder="Digite seu nome" required>
+
+                <label for="destination">Destino</label>
+                <select id="destination" required>
+                    <option value="">Escolha uma praia</option>
+                    <option>Ubatuba</option>
+                    <option>Florianópolis</option>
+                    <option>Porto Seguro</option>
+                </select>
+
+                <label for="date">Data da viagem</label>
+                <input id="date" type="date" required>
+
+                <label for="people">Quantidade de pessoas</label>
+                <input id="people" type="number" min="1" max="10" value="1" required>
+
+                <label for="contact">Telefone ou e-mail</label>
+                <input id="contact" type="text" placeholder="Seu contato" required>
+
+                <button type="submit">Enviar inscrição</button>
+                <p id="trip-message"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>Pé na areia - Projeto escolar</footer>
+    <script src="script.js"></script>
+</body>
+</html>
